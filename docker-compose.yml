@@ -1,0 +1,16 @@
+services:
+  postgres:
+    image: postgres:16
+    container_name: ecommerce_postgres
+    environment:
+      POSTGRES_DB: ecommerce_db
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+    ports:
+      - "5432:5432"
+    volumes:
+      - "D:/Работа/Data Analyst/Data Base/Marketing & E-Commerce Analytics Dataset/Dataset:/data"
+      - postgres_data:/var/lib/postgresql/data
+
+volumes:
+  postgres_data:

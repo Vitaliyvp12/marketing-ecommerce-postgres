@@ -1,0 +1,12 @@
+# CSV files are not uploaded to GitHub
+data/*.csv
+data/*.zip
+*.csv
+*.zip
+
+# System files
+.DS_Store
+Thumbs.db
+
+# DBeaver local files
+.dbeaver/
