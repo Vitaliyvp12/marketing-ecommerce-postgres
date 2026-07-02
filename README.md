@@ -40,7 +40,8 @@ postgres_ecommerce/
 ├── sql/
 │   ├── 01_create_tables.sql
 │   ├── 02_load_data.sql
-│   └── 03_create_indexes.sql
+│   ├── 03_create_indexes.sql
+│   └── 04_analysis_queries.sql
 │
 ├── docker-compose.yml
 ├── README.md
@@ -73,7 +74,11 @@ Run SQL scripts in this order:
 sql/01_create_tables.sql
 sql/02_load_data.sql
 sql/03_create_indexes.sql
+sql/04_analysis_queries.sql
 ```
+
+The first three scripts prepare the database.  
+The fourth script contains analytical queries and can be run query by query.
 
 ## CSV files
 
@@ -103,6 +108,21 @@ FROM '/data/events.csv'
 DELIMITER ','
 CSV HEADER;
 ```
+
+## Analysis queries
+
+The project includes analytical SQL queries for:
+
+- Revenue by month
+- Transactions by product category
+- Top products by revenue
+- Campaign performance
+- Conversion funnel by event_type
+- Customer segmentation by country and loyalty_tier
+- Refund rate
+- Average order value
+- Revenue by acquisition channel
+- Experiment group comparison
 
 ## Example analytical query
 
@@ -165,3 +185,5 @@ docker exec -it ecommerce_postgres ls /data
 The local PostgreSQL database was successfully created and populated with CSV data.
 
 The data was checked by row counts after import.
+
+The repository also includes analytical SQL queries for further marketing and e-commerce analysis.
